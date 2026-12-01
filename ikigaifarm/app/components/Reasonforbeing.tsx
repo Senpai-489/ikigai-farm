@@ -35,7 +35,7 @@ const Reasonforbeing = () => {
   {/* Main Event Image */}
   <div className="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl">
     <Image
-      src="/dandiyanights.jpeg"
+      src="/litFest.jpeg"
       alt="Dandiya Nights"
       width={1000}
       height={400}
@@ -52,7 +52,7 @@ const Reasonforbeing = () => {
 
     {/* District */}
     <a
-      href="https://www.district.in/events/ikigai-dandiya-nights-2026-noida-oct17-2026-buy-tickets"
+      href="https://www.district.in/events/global-kids-literature-fest-2027-jan16-2027-buy-tickets"
       className="group flex min-w-0 items-center gap-2 rounded-xl border border-black/10 bg-white p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:gap-4 sm:rounded-2xl sm:p-3"
     >
       <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg sm:h-16 sm:w-20 sm:rounded-xl">
@@ -82,7 +82,7 @@ const Reasonforbeing = () => {
 
     {/* BookMyShow */}
     <a
-      href="https://in.bookmyshow.com/activities/ikigai-dandiya-nights-2026-noida/ET00510140?utm_source=ig&utm_medium=social&utm_content=link_in_bio"
+      href="https://in.bookmyshow.com/events/global-kids-literature-fest-2027/etqi059mws"
       className="group flex min-w-0 items-center gap-2 rounded-xl border border-black/10 bg-white p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:gap-4 sm:rounded-2xl sm:p-3"
     >
       <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg sm:h-16 sm:w-20 sm:rounded-xl">
@@ -117,86 +117,6 @@ const Reasonforbeing = () => {
 {/* CHRISTMAS CARNIVAL */}
 {/* ====================================================== */}
 
-<div className="mt-6 px-4 w-full space-y-4 sm:mt-8">
-  {/* Main Event Image */}
-  <div className="group relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl">
-    <Image
-      src="/ChristmasPoster.jpeg"
-      alt="Christmas Carnival"
-      width={1000}
-      height={400}
-      quality={70}
-      sizes="100vw"
-      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02] sm:h-[350px] lg:h-full"
-    />
-
-    <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/70 to-transparent" />
-  </div>
-
-  {/* Booking Options */}
-  <div className="grid grid-cols-2 gap-2 sm:gap-3">
-
-    {/* District */}
-    <a
-      href="https://www.district.in/events/ikigai-christmas-carnival-food-festival-2026-dec20-2026-buy-tickets"
-      className="group flex min-w-0 items-center gap-2 rounded-xl border border-black/10 bg-white p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:gap-4 sm:rounded-2xl sm:p-3"
-    >
-      <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg sm:h-16 sm:w-20 sm:rounded-xl">
-        <img
-          src="/DistrictLogoPurple.jpeg"
-          alt="Book on District"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-        />
-
-        <div className="absolute inset-0 bg-black/20" />
-      </div>
-
-      <div className="min-w-0 flex-1">
-        <p className="text-[8px] font-medium uppercase tracking-wider text-black/40 sm:text-xs">
-          Tickets
-        </p>
-
-        <p className="mt-0.5 truncate text-[10px] font-semibold leading-tight text-black sm:text-base">
-          Book on District
-        </p>
-      </div>
-
-      <div className="hidden h-7 w-7 shrink-0 items-center justify-center rounded-full bg-black text-sm text-white transition-transform duration-300 group-hover:translate-x-1 sm:flex sm:h-9 sm:w-9 sm:text-base">
-        →
-      </div>
-    </a>
-
-    {/* BookMyShow */}
-    <a
-      href="https://in.bookmyshow.com/activities/ikigai-christmas-carnival-food-festival-2026/ET00510138"
-      className="group flex min-w-0 items-center gap-2 rounded-xl border border-black/10 bg-white p-2 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:gap-4 sm:rounded-2xl sm:p-3"
-    >
-      <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg sm:h-16 sm:w-20 sm:rounded-xl">
-        <img
-          src="/bookmyshowlogosmall.png"
-          alt="Book on BookMyShow"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-        />
-
-        <div className="absolute inset-0 bg-black/20" />
-      </div>
-
-      <div className="min-w-0 flex-1">
-        <p className="text-[8px] font-medium uppercase tracking-wider text-black/40 sm:text-xs">
-          Tickets
-        </p>
-
-        <p className="mt-0.5 truncate text-[10px] font-semibold leading-tight text-black sm:text-base">
-          BookMyShow
-        </p>
-      </div>
-
-      <div className="hidden h-7 w-7 shrink-0 items-center justify-center rounded-full bg-black text-sm text-white transition-transform duration-300 group-hover:translate-x-1 sm:flex sm:h-9 sm:w-9 sm:text-base">
-        →
-      </div>
-    </a>
-  </div>
-</div>
 
   </div> 
 
